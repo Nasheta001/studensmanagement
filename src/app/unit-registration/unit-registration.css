@@ -1,0 +1,59 @@
+/* Page background */
+.unit-registration-page {
+  background-color: #e2e8f0; /* gray-300 */
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+/* Form card (paper look) */
+.form-card {
+  background-color: #fff;
+  width: 100%;
+  max-width: 850px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Title underline */
+.title {
+  text-decoration: underline;
+  font-weight: 700;
+}
+
+/* Underline for Registration Type */
+.underline {
+  border: 0;
+  border-bottom: 2px solid #000;
+  margin-top: 2px;
+  margin-bottom: 10px;
+  width: 100%;
+}
+
+/* Divider between sections */
+.section-divider {
+  border: 0;
+  border-top: 3px solid #000;
+  margin: 25px 0;
+}
+
+/* Table header (black row) */
+.table-dark th {
+  background-color: #000 !important;
+  color: #fff !important;
+  text-transform: uppercase;
+}
+
+/* Red buttons */
+.btn-danger {
+  background-color: #d32f2f;
+  border: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.btn-danger:hover {
+  background-color: #b71c1c;
+}

@@ -1,0 +1,97 @@
+.main-menu-page {
+  background-color: #e2e8f0; /* gray-300 */
+  min-height: 100vh;
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+
+/* Page Title */
+.title {
+  text-decoration: underline;
+  color: #0d47a1;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* Moving Text Container - Oval/Capsule */
+.moving-text-container {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 15px 30px;
+  background-color: #e3f2fd; /* soft blue */
+  border-radius: 50px; /* capsule/oval shape */
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+/* Moving Text inside Oval */
+.moving-text {
+  display: inline-block;
+  white-space: nowrap;
+  color: #0d47a1; /* deep blue */
+  font-weight: 700;
+  font-size: 1.8rem;
+  position: relative;
+  animation: moveText 6s ease-in-out infinite alternate;
+}
+
+/* Keyframes for back-and-forth motion */
+@keyframes moveText {
+  0% {
+    left: 0%;
+  }
+  100% {
+    left: 20%; /* adjust to control how far text moves */
+  }
+}
+
+/* Cards */
+.card {
+  transition: all 0.3s ease;
+  border-radius: 12px;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card-title {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.card-text {
+  color: #555;
+  font-size: 0.95rem;
+}
+
+/* Buttons */
+.btn-outline-primary {
+  border-color: #1976d2;
+  color: #1976d2;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.btn-outline-primary:hover {
+  background-color: #1976d2;
+  color: #fff;
+}
+
+/* Info Section */
+.info-section {
+  max-width: 850px;
+  margin: 0 auto;
+  border-left: 5px solid #1976d2;
+  padding: 25px;
+  border-radius: 12px;
+}
+
+ul li {
+  margin-bottom: 8px;
+  font-size: 1rem;
+}

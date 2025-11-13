@@ -1,0 +1,43 @@
+/* Sidenav container full height */
+.sidenav-container {
+  height: 100vh;
+}
+
+/* Sidenav styling */
+.sidenav {
+  width: 250px;
+  background-color: #1976d2; /* Blue background */
+  color: white;
+}
+
+/* Toolbar inside sidenav */
+.sidenav-toolbar {
+  background-color: #1565c0; /* Slightly darker blue */
+  color: white;
+  font-weight: bold;
+}
+
+/* Nav list item styling */
+.mat-nav-list .mat-list-item {
+  color: white;
+  transition: background-color 0.3s, color 0.3s;
+  border-radius: 4px;
+  margin: 2px 8px; /* Small spacing between items */
+}
+
+/* Hover / Focus effect */
+.mat-nav-list .mat-list-item:hover,
+.mat-nav-list .mat-list-item:focus {
+  background-color: #0d47a1; /* Darker blue on hover */
+  color: white;
+}
+
+/* Active router link */
+.mat-nav-list .mat-list-item.active-link {
+  background-color: #0d47a1; /* Keep active link highlighted */
+}
+
+/* Content padding */
+.content {
+  padding: 16px;
+}

@@ -1,0 +1,60 @@
+.registration-page {
+  background-color: #f3f4f6; /* gray-300 */
+  min-height: 100vh;
+  padding: 50px 15px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.form-card {
+  background-color: #ffffff; /* white card */
+  border-radius: 12px;
+  max-width: 500px;
+  width: 100%;
+  padding: 30px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.form-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+.form-title {
+  color: #0d47a1;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.form-label {
+  font-weight: 500;
+}
+
+.form-control, .form-select, textarea.form-control {
+  border-radius: 6px;
+  padding: 10px 12px;
+  border: 1px solid #ced4da;
+  transition: all 0.3s ease;
+}
+
+.form-control:focus, .form-select:focus, textarea.form-control:focus {
+  border-color: #1976d2;
+  box-shadow: 0 0 5px rgba(25, 118, 210, 0.3);
+}
+
+textarea.form-control {
+  resize: none;
+}
+
+.btn-primary {
+  font-weight: 600;
+  font-size: 1rem;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #0d47a1;
+  border-color: #0d47a1;
+}
